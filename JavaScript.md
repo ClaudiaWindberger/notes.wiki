@@ -22,7 +22,8 @@ myStr = "Job";
 ``` 
 !NOTE: Unlike strings, the entries of arrays are mutable and can be changed freely.
 
-// Print
+##Print
+```js
 console.log("Name: " + myString);
 ```
 If instead of print you just want to save result use "return"
@@ -37,7 +38,7 @@ alert('Hello JavaScript!');
 var header = document.getElementsByClassName('example-class-name');
 ```
 
-#Random
+##Random
 Random number between 0 and 1
 ```js
 Math.random();
@@ -48,16 +49,16 @@ Random number between 0 and 50
 Math.random() * 50;
 ```
 
-#Round down
+##Round down
 ```js
 Math.floor();
 ```
 
-#Comments
+##Comments
 // Small comment
 /* Long comment */
 
-#If true
+##If true
 ```js
 var needCoffee = true;
 if (needCoffee) {
@@ -67,9 +68,38 @@ if (needCoffee) {
 }
 ```
 
-#Comparisons
+##Comparisons
 "==="
 "!=="
+
+```js
+  if (val == 12) { // Change this line
+    return "Equal";
+  }
+```
+Will return true if the val is 12 and "12"
+```js
+  if (val === 12) { // Change this line
+    return "Equal";
+  }
+```
+will only return true if val is 12
+
+Same with != and !==
+
+Careful with && operators!
+This will return an arrow
+```js
+if (val <= 50 && >= 25) {
+   return "Yes";
+ }
+```
+This is right
+```js
+if (val <= 50 && val >= 25) {
+   return "Yes";
+}
+```
 
 #Switch statement
 For more readability with long else ifs
@@ -131,11 +161,16 @@ console.log(hello[6]);
 console.log(bucketList.length);
 ```
 
-##Push new items to array
+##Push new items to end of array
 ```js
 var bucketList = ['item 0', 'item 1', 'item 2'];
 
 bucketList.push('item 3', 'item 4');
+```
+
+##Push new items to beginning of array
+```js
+ourArray.unshift("Happy"); 
 ```
 
 ##Delete last item from array
@@ -143,6 +178,11 @@ bucketList.push('item 3', 'item 4');
 var bucketList = ['item 0', 'item 1', 'item 2'];
 
 bucketList.pop();
+```
+
+##Delete first item from array
+```js
+bucketList.shift();
 ```
 
 #Loops
