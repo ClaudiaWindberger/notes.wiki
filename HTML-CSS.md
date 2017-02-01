@@ -71,6 +71,28 @@ p.breaking {
 }
 ```
 
+##Target specific children
+Target only fifth
+```css
+li:nth-child(5) {
+    color: green;   
+}
+```
+
+Target all except first five
+```css
+li:nth-child(n+6) {
+    color: green;   
+}
+```
+
+Target only first five
+```css
+li:nth-child(-n+5) {
+    color: green;   
+}
+```
+
 #Center align with margin auto
 Only possible if div has a set width
 
