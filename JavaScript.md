@@ -1,0 +1,191 @@
+#Basics
+Link to a js file and include jquery before closing body tag
+```html
+<script src='https://code.jquery.com/jquery-3.1.0.min.js'></script>
+<script src='js/main.js'></script>
+```
+
+```js
+var myString = "undefined";
+var myNumber = 5;
+var myBoolean = true;
+
+##Strings
+Quotes in a string:
+```js
+var sampleStr = "Alan said, \"Peter is learning JavaScript\".";
+```
+String values are immutable, which means that they cannot be altered once created. You need to assign a new value:
+```js
+var myStr = "Bob";
+myStr = "Job";
+``` 
+!NOTE: Unlike strings, the entries of arrays are mutable and can be changed freely.
+
+// Print
+console.log("Name: " + myString);
+```
+If instead of print you just want to save result use "return"
+
+##Create pop up
+```js
+alert('Hello JavaScript!');
+```
+
+##Select a class from HTML
+```js
+var header = document.getElementsByClassName('example-class-name');
+```
+
+#Random
+Random number between 0 and 1
+```js
+Math.random();
+```
+
+Random number between 0 and 50
+```js
+Math.random() * 50;
+```
+
+#Round down
+```js
+Math.floor();
+```
+
+#Comments
+// Small comment
+/* Long comment */
+
+#If true
+```js
+var needCoffee = true;
+if (needCoffee) {
+    console.log('Finding coffee');
+} else {
+    console.log('Keep on keeping on!');
+}
+```
+
+#Comparisons
+"==="
+"!=="
+
+#Switch statement
+For more readability with long else ifs
+
+```js
+var groceryItem = 'papaya';
+
+switch (groceryItem) {
+  case 'tomato':
+    console.log('Tomatoes are $0.49');
+    break;
+  case 'lime':
+    console.log('Limes are $1.49');
+    break;
+  case 'papaya':
+    console.log('Papayas are $1.29');
+    break;
+  default:
+    console.log('Invalid item');
+    break;
+}
+```
+
+#Functions
+```js
+var calculatorOn = false;
+
+function pressPowerButton() {
+  if (calculatorOn) {
+    console.log('Calculator turning off.');
+    calculatorOn = false;
+  } else {
+    console.log('Calculator turning on.');
+    calculatorOn = true;
+  }
+}
+
+pressPowerButton();
+// Output: Calculator turning on.
+
+pressPowerButton();
+// Output: Calculator turning off.
+```
+
+#Arrays
+```js
+var bucketList = ['Rappel into a cave', 'Take a falconry class', 'Learn to juggle'];
+```
+
+##Print a character of a string - same as array
+```js
+var hello = 'Hello World';
+console.log(hello[6]);
+// Output: W
+```
+
+##Get length of array
+```js
+console.log(bucketList.length);
+```
+
+##Push new items to array
+```js
+var bucketList = ['item 0', 'item 1', 'item 2'];
+
+bucketList.push('item 3', 'item 4');
+```
+
+##Delete last item from array
+```js
+var bucketList = ['item 0', 'item 1', 'item 2'];
+
+bucketList.pop();
+```
+
+#Loops
+##For loops
+Loop through all values of an array
+
+```js
+var animals = ["Grizzly Bear", "Sloth", "Sea Lion"];
+
+for (var i = 0; i < animals.length; i++) {
+  console.log(animals[i]);
+}
+
+// Output:
+// Grizzly Bear
+// Sloth
+// Sea Lion
+```
+
+##Compare two arrays for a matching value
+```js
+var myPlaces = ['Paris', 'New York', 'Barcelona'];
+var friendPlaces = ['Rome', 'Chicago', 'Paris'];
+
+for (var i = 0; i < myPlaces.length; i++) {
+  
+  for (var j = 0; j < friendPlaces.length; j++) {
+    	if(myPlaces[i] === friendPlaces[j]){
+         console.log(myPlaces[i]);
+         }
+  }
+}
+```
+##For loop
+Loop until condition is true - then stop
+Example: Draw a random card until you got spade
+```js
+var cards = ['Diamond', 'Spade', 'Heart', 'Club'];
+var currentCard = "Heart";
+
+while(currentCard !== "Spade"){
+      console.log(currentCard);
+  		var randomNumber = Math.floor(Math.random() * 3);
+  		currentCard = cards[randomNumber];
+      }
+```
