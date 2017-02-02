@@ -263,3 +263,23 @@ var myObj = {
 var prop1val = myObj.prop1; // val1
 var prop2val = myObj.prop2; // val2
 ```
+The second way to access the properties of an object is bracket notation ([]). If the property of the object you are trying to access has a space in it, you will need to use bracket notation.
+```js
+var myObj = {
+  "Space Name": "Kirk",
+  "More Space": "Spock"
+};
+myObj["Space Name"]; // Kirk
+myObj['More Space']; // Spock
+```
+Like this you can also use a variable as value:
+```js
+var myDog = "Hunter";
+var dogs = {
+  Fido: "Mutt",
+  Hunter: "Doberman",
+  Snoopie: "Beagle"
+}
+var breed = dogs[myDog];
+console.log(breed);// "Doberman"
+```
