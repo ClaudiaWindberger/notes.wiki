@@ -27,6 +27,7 @@ myStr = "Job";
 console.log("Name: " + myString);
 ```
 If instead of print you just want to save result use "return"
+!NOTE When a return statement is reached, the execution of the current function stops and control returns to the calling location.
 
 ##Create pop up
 ```js
@@ -120,6 +121,19 @@ switch (groceryItem) {
   default:
     console.log('Invalid item');
     break;
+}
+```
+
+If you want the same result for more cases:
+```js
+switch(val) {
+  case 1:
+  case 2:
+  case 3:
+    console.log("1, 2, or 3");
+    break;
+  case 4:
+    console.log("4 alone");
 }
 ```
 
@@ -228,4 +242,24 @@ while(currentCard !== "Spade"){
   		var randomNumber = Math.floor(Math.random() * 3);
   		currentCard = cards[randomNumber];
       }
+```
+
+#OBJECTS
+Objects are similar to arrays, except that instead of using indexes to access and modify their data, you access the data in objects through what are called properties.
+```js
+var cat = {
+  "name": "Whiskers",
+  "legs": 4,
+  "tails": 1,
+  "enemies": ["Water", "Dogs"]
+};
+```
+##Accessing objects
+```js
+var myObj = {
+  prop1: "val1",
+  prop2: "val2"
+};
+var prop1val = myObj.prop1; // val1
+var prop2val = myObj.prop2; // val2
 ```
