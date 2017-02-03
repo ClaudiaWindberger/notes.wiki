@@ -283,3 +283,73 @@ var dogs = {
 var breed = dogs[myDog];
 console.log(breed);// "Doberman"
 ```
+
+##Changing object properties / add a new property
+```js
+var myDog = {
+  "name": "Coder",
+  "legs": 4,
+};
+myDog["name"] = "Happy Coder";
+```
+In the same way you can add a new property
+
+##Delete a property
+```js
+delete myDog["tails"];
+```
+
+##Check if property exists
+```js
+var myObj = {
+  top: "hat",
+  bottom: "pants"
+};
+myObj.hasOwnProperty("top");    // true
+myObj.hasOwnProperty("middle"); // false
+```
+
+##JSON (nested objects)
+A data interchange format used to store data.
+Additional objects need to be seperated by comma.
+```js
+var myMusic = [
+  {
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "release_year": 1973,
+    "formats": [ 
+      "CS", 
+      "8T", 
+      "LP" ],
+    "gold": true
+  },
+    {
+    "artist": "Billy Joel",
+    "title": "Piano Man",
+    "release_year": 1973,
+    "formats": [ 
+      "CS", 
+      "8T", 
+      "LP" ],
+    "gold": true
+  }
+];
+```
+
+###Accessing nested properties
+```js
+var ourStorage = {
+  "desk": {
+    "drawer": "stapler"
+  },
+  "cabinet": {
+    "top drawer": { 
+      "folder1": "a file",
+      "folder2": "secrets"
+    },
+    "bottom drawer": "soda"
+  }
+};
+ourStorage.cabinet["top drawer"].folder2;  // "secrets"
+```
