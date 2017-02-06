@@ -44,10 +44,16 @@ Random number between 0 and 1
 ```js
 Math.random();
 ```
+!NOTE: Needs to be capital letter!!
 
 Random number between 0 and 50
 ```js
 Math.random() * 50;
+```
+
+Random number between min and max
+```js
+Math.random() * (max - min + 1)) + min
 ```
 
 ##Round down
