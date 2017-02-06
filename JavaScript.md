@@ -10,17 +10,6 @@ var myString = "undefined";
 var myNumber = 5;
 var myBoolean = true;
 
-##Strings
-Quotes in a string:
-```js
-var sampleStr = "Alan said, \"Peter is learning JavaScript\".";
-```
-String values are immutable, which means that they cannot be altered once created. You need to assign a new value:
-```js
-var myStr = "Bob";
-myStr = "Job";
-``` 
-!NOTE: Unlike strings, the entries of arrays are mutable and can be changed freely.
 
 ##Print
 ```js
@@ -107,6 +96,34 @@ if (val <= 50 && val >= 25) {
    return "Yes";
 }
 ```
+
+#Strings
+##Quotes in a string:
+```js
+var sampleStr = "Alan said, \"Peter is learning JavaScript\".";
+```
+String values are immutable, which means that they cannot be altered once created. You need to assign a new value:
+```js
+var myStr = "Bob";
+myStr = "Job";
+``` 
+!NOTE: Unlike strings, the entries of arrays are mutable and can be changed freely.
+
+##Look for strings or string patterns (expressions)
+We want to find the word "the" in the string "The dog chased the cat", we could use the following regular expression: 
+
+```js
+var testString ="The dog chased the cat";
+var expression = /the/gi;
+```
+And count the matches of expression in testString
+```js
+var theCount = testString.match(expression).length;
+```
+
+/ is the end of the regular expression.
+g means global, which causes the pattern to return all matches in the string, not just the first one.
+i means that we want to ignore the case (uppercase or lowercase)
 
 #Switch statement
 For more readability with long else ifs
