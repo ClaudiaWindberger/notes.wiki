@@ -230,7 +230,7 @@ for (var i = 0; i < myPlaces.length; i++) {
   }
 }
 ```
-##For loop
+##While loop
 Loop until condition is true - then stop
 Example: Draw a random card until you got spade
 ```js
