@@ -190,12 +190,14 @@ Define a variable but instead of assigning it to element, create new element
 ```js
 $p = $("<p>I'm a new paragraph!</p>");
 ```
+
 ##Inserting newly created element
 .append() inserts the specified element as the last child of the target element. .prepend() inserts the specified element as the first child of the target element.
 ```js
 $(".info").append("<p>Stuff!</p>");
 $(".info").prepend("<p>Stuff!</p>");
 ```
+
 ##Add before or after a specific element
 (not as child)
 ```js
@@ -209,11 +211,23 @@ var $paragraph = $("p"); // existing element
 $("div").after($paragraph); // Move it!
 ```
 
+Another way of doing this is appendTo
+Move your target2 element from your left-well to your right-well.
+```js
+$("#target4").appendTo("#left-well");
+```
+
 #Empty and remove an element
 .empty() deletes an element's content and all its descendants. 
 .remove() deletes the element itself.
 ```js
 .remove($paragraph);
+```
+
+#Clone an element
+For example, if we wanted to copy target2 from our left-well to our right-well, we would use:
+```js
+$("#target2").clone().appendTo("#right-well");
 ```
 
 #Add and remove class
@@ -236,6 +250,12 @@ $("div").height("100px");
 ##Changing general CSS
 ```js
  $("div").css("background-color","#008800");
+```
+
+##Adjust properties of an element
+Disable button (grey out)
+```js
+$("button").prop("disabled", true);
 ```
 
 ##Changing content
@@ -294,6 +314,28 @@ An element has focus when we click on it or tab over to it. Often used for forms
 $("input").focus(function(){
      $(this).css("outline-color", "#FF0000");
 });
+```
+
+#Targeting
+
+##Targeting parent of an element
+```js
+$("#mydiv").parent().css("background-color", "red");
+```
+
+##Targeting child of an element
+```js
+$("#mydiv").children().css("color", "blue")
+```
+
+##Targeting specific child
+```js
+$(".target:nth-child(3)").addClass("animated bounce");
+```
+
+##Targeting even numbered elements
+```js
+$(".target:odd").addClass("animated shake");
 ```
 
 #jQuery UI
