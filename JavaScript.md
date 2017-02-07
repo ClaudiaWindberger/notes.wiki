@@ -248,6 +248,46 @@ bucketList.pop();
 bucketList.shift();
 ```
 
+##Maps (Go through every value in an array within function)
+The function will perform the return for every value in the array
+```js
+var oldArray = [1, 2, 3];
+var timesFour = oldArray.map(function(val){
+  return val * 4;
+});
+console.log(timesFour); // returns [4, 8, 12]
+```
+
+##Filter
+The filter method is used to iterate through an array and filter out elements where a given condition is not true.
+
+In the new array only keep elements that are not 5:
+```js
+array = array.filter(function(val) {
+  return val !== 5;
+});
+```
+
+##Sort
+Sort from small to large
+```js
+var array = [1, 12, 21, 2];
+array.sort(function(a, b) {
+  return a - b;
+});
+```
+
+##Reverse
+```js
+var myArray = [1, 2, 3];
+myArray.reverse();
+```
+
+##Merge arrays
+```js
+newArray = oldArray.concat(otherArray);
+```
+
 #Loops
 ##For loops
 Loop through all values of an array
