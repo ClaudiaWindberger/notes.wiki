@@ -464,5 +464,4 @@ var Car = function(wheels, seats, engines) {
 ```js
 var myCar = new Car(6, 3, 1);
 ```
-
-
+This means the variables are also accessible outside the function. If you want it to be private, define a var within the function.
