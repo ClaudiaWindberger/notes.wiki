@@ -414,3 +414,55 @@ for (var i=0; i < arr.length; i++) {
   }
 }
 ```
+
+##Construct objects with function
+Instead of
+```js
+var car = {
+  "wheels":4,
+  "engines":1,
+  "seats":5
+};
+```
+We can declare it like this
+```js
+var Car = function() {
+  this.wheels = 4;
+  this.engines = 1;
+  this.seats = 5;
+};
+```
+A constructor function is given a capitalized name to make it clear that it is a constructor.
+
+###Add new properties to the constructor
+Now we don't need to repeat all properties when creating a new object. We can just call the function:
+```js
+var myCar = new Car();
+```
+In the background the object will now look like this:
+```js
+{
+  wheels: 4,
+  engines: 1,
+  seats: 5
+}
+```
+It can now be treated like any other object. For example we want to add an additional property:
+```js
+myCar.nickname = "car";
+```
+
+###I want to choose the values individually
+Just add parameters:
+```js
+var Car = function(wheels, seats, engines) {
+  this.wheels = wheels;
+  this.seats = seats;
+  this.engines = engines;
+};
+```
+```js
+var myCar = new Car(6, 3, 1);
+```
+
+
