@@ -288,6 +288,19 @@ myArray.reverse();
 newArray = oldArray.concat(otherArray);
 ```
 
+##Split string into array
+Split after every "s"
+```js
+var array = string.split('s');
+```
+
+##Join arrays to string
+```js
+var veggies = ["Celery", "Radish", "Carrot", "Potato"];
+var salad = veggies.join(" and ");
+console.log(salad); // "Celery and Radish and Carrot and Potato" 
+```
+
 #Loops
 ##For loops
 Loop through all values of an array
