@@ -125,6 +125,32 @@ var theCount = testString.match(expression).length;
 g means global, which causes the pattern to return all matches in the string, not just the first one.
 i means that we want to ignore the case (uppercase or lowercase)
 
+##Find numbers with regular expressions
+With the digit selector "/d" we can find one digit in a string
+Appending a plus sign (+) after the selector, allows this regular expression to match one or more digits.
+
+```js
+var expression = /\d+/g;
+```
+
+##Find white space in a string
+We can also use regular expression selectors like \s to find whitespace in a string.
+
+The whitespace characters are " " (space), \r (the carriage return), \n (newline), \t (tab), and \f (the form feed).
+
+```js
+var expression = /\s+/g;  
+```
+
+##Invert a regular expression
+You can invert any match by using the uppercase version of the regular expression selector.
+For example, \s will match any whitespace, and \S will match anything that isn't whitespace.
+
+```js
+var expression = /\S/g;
+```
+Finds non-space characters
+
 #Switch statement
 For more readability with long else ifs
 
