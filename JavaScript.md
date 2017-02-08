@@ -268,6 +268,11 @@ array = array.filter(function(val) {
 });
 ```
 
+##Only keep A-Z and numbers in a string
+```js
+ var Result = string.replace(/[^A-Za-z0-9]/g, '');
+```
+
 ##Sort
 Sort from small to large
 ```js
