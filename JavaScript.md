@@ -273,6 +273,11 @@ array = array.filter(function(val) {
  var Result = string.replace(/[^A-Za-z0-9]/g, '');
 ```
 
+##Turn first character of string to uppercase:
+```js
+str = str.replace(/(^|\s)[a-z]/g,function(f){return f.toUpperCase();});
+```
+
 ##Sort
 Sort from small to large
 ```js
