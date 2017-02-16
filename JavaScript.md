@@ -151,6 +151,19 @@ var expression = /\S/g;
 ```
 Finds non-space characters
 
+##Substring and substr
+substr (MDN) takes parameters as (from, length).
+substring (MDN) takes parameters as (from, to).
+```js
+console.log("abc".substr(1,2)); // returns "bc"
+console.log("abc".substring(1,2)); // returns "b"
+```
+
+```js
+var anyString = 'Mozilla';
+var anyString4 = anyString.substring(anyString.length - 4); // Displays 'illa' the last 4 characters
+```
+
 #Switch statement
 For more readability with long else ifs
 
