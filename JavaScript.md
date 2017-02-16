@@ -164,6 +164,15 @@ var anyString = 'Mozilla';
 var anyString4 = anyString.substring(anyString.length - 4); // Displays 'illa' the last 4 characters
 ```
 
+##Slice a string
+```js
+var str1 = 'The morning is upon us.', // the length of str1 is 23.
+    str2 = str1.slice(1, 8), // OUTPUT: he morn
+    str3 = str1.slice(4, -2), // OUTPUT: morning is upon u
+    str4 = str1.slice(12), // OUTPUT: is upon us.
+```
+str.slice(4, -2) extracts the fifth character through the third to last character in the string.
+
 #Switch statement
 For more readability with long else ifs
 
