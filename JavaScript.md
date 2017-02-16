@@ -270,6 +270,30 @@ bucketList.pop();
 bucketList.shift();
 ```
 
+##Slice arrays
+```js
+var fruits = ['Banana', 'Orange', 'Lemon', 'Apple', 'Mango'];
+var citrus = fruits.slice(1, 3); // ['Orange','Lemon']
+```
+
+##Splice (add element in certain position)
+```js
+array.splice(start)
+array.splice(start, deleteCount)
+array.splice(start, deleteCount, item1, item2, ...)
+```
+
+Add drum after second element
+```js
+var myFish = ['angel', 'clown', 'mandarin', 'sturgeon'];
+myFish.splice(2, 0, 'drum');  // ["angel", "clown", "drum", "mandarin", "sturgeon"]
+```
+
+And remove it again
+```js
+myFish.splice(2, 1); 
+```
+
 ##Maps (Go through every value in an array within function)
 The function will perform the return for every value in the array
 ```js
