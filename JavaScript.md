@@ -276,7 +276,7 @@ var fruits = ['Banana', 'Orange', 'Lemon', 'Apple', 'Mango'];
 var citrus = fruits.slice(1, 3); // ['Orange','Lemon']
 ```
 
-##Splice (add element in certain position)
+##Splice (add or remove element in certain position)
 ```js
 array.splice(start)
 array.splice(start, deleteCount)
