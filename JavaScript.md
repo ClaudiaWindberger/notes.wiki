@@ -337,6 +337,14 @@ array = array.filter(function(val) {
 });
 ```
 
+##Only keep non falsy characters
+falsy = Booleans (false, null, 0, "", undefined, and NaN)
+```js
+ var myArray = arr.filter(function(val){ 
+    return Boolean(val) !== false; 
+  });
+```
+
 ##Only keep A-Z and numbers in a string
 ```js
  var Result = string.replace(/[^A-Za-z0-9]/g, '');
