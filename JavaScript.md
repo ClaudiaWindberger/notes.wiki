@@ -208,6 +208,29 @@ switch(val) {
 }
 ```
 
+##Indexof (check how many chars of one string match another)
+```js
+'Blue Whale'.indexOf('Blue');     // returns  0
+'Blue Whale'.indexOf('Blute');    // returns -1
+```
+! It is case sensitive
+
+Add a starting point (it will still return the original position - not from the starting point)
+```js
+'Blue Whale'.indexOf('Whale', 0); // returns  5
+'Blue Whale'.indexOf('Whale', 5); // returns  5
+```
+
+Return the position of the last found match
+```js
+var anyString = 'Brave new world';
+
+console.log(anyString.indexOf('w'));
+// logs 8
+console.log(anyString.lastIndexOf('w'));
+// logs 10
+```
+
 #Functions
 ```js
 var calculatorOn = false;
