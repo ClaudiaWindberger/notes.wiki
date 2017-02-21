@@ -40,3 +40,13 @@ json = json.filter(function(val) {
   return (val.id !== 1);
 });
 ```
+
+#GET GEOLOCATION DATA
+The navigator will get our user's current longitude and latitude.
+```js
+if (navigator.geolocation) {
+  navigator.geolocation.getCurrentPosition(function(position) {
+    $("#data").html("latitude: " + position.coords.latitude + "<br>longitude: " + position.coords.longitude);
+  });
+}
+```
