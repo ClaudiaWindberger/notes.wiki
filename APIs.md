@@ -14,27 +14,19 @@ $("#getMessage").on("click", function(){
 });
 ```
 
-Now that we're getting data from a JSON API, let's display it in our HTML.
-We can use the .forEach() method to loop through our data and modify our HTML elements.
-First, let's declare an html variable with var html = "";.
-Then, let's loop through our JSON, adding more HTML to that variable. When the loop is finished, we'll render it.
+Each object in our JSON array contains an imageLink key with a value that is the URL of a cat's image.
+When we're looping through these objects, let's use this imageLink property to display this image in an img element.
 
 ```js
-$("#getMessage").on("click", function() {
-      $.getJSON("/json/cats.json", function(json) {
-
+    $("#getMessage").on("click", function() {
+      $.getJSON("/json/cats.json", function(json) {
         var html = "";
-
         json.forEach(function(val) {
-          var keys = Object.keys(val);
           html += "<div class = 'cat'>";
-          keys.forEach(function(key) {
-            html += "<strong>" + key + "</strong>: " + val[key] + "<br>";
-          });
-          html += "</div><br>";
+          html += "<img src = '" + val.imageLink + "' " + "alt='" + val.altText + "'>";
+          html += "</div>";
         });
-
-        $(".message").html(html);
-      });
+        $(".message").html(html);
+      });
     });
 ```
