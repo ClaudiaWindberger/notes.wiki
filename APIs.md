@@ -22,9 +22,9 @@ When we're looping through these objects, let's use this imageLink property to d
       $.getJSON("/json/cats.json", function(json) {
         var html = "";
         json.forEach(function(val) {
-          html += "<div class = 'cat'>";
-          html += "<img src = '" + val.imageLink + "' " + "alt='" + val.altText + "'>";
-          html += "</div>";
+           html += "<div class = 'cat'>";
+           html += "<img src = '" + val.imageLink + "' " + "alt='" + val.altText + "'>";
+           html += "</div>";
         });
         $(".message").html(html);
       });
