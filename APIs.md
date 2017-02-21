@@ -30,3 +30,13 @@ When we're looping through these objects, let's use this imageLink property to d
       });
     });
 ```
+
+##Filter data before displaying
+If we don't want to render every cat photo we get from our Free Code Camp's Cat Photo JSON API, we can pre-filter the json before we loop through it.
+
+Let's filter out the cat whose "id" key has a value of 1.
+```js
+json = json.filter(function(val) {
+  return (val.id !== 1);
+});
+```
