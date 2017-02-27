@@ -97,6 +97,11 @@ if (val <= 50 && val >= 25) {
 }
 ```
 
+##Check if value is a number
+```js
+isNaN(val)
+```
+
 ##Check if value is a boolean
 ```js
 if(typeof(variable) === "boolean"){
