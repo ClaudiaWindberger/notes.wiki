@@ -362,6 +362,13 @@ falsy = Booleans (false, null, 0, "", undefined, and NaN)
  var Result = string.replace(/[^A-Za-z0-9]/g, '');
 ```
 
+##Remove Duplicates
+```js
+    var unique = myArray.filter(function(elem, index, self) {
+    return index == self.indexOf(elem);
+});
+```
+
 ##Turn first character of string to uppercase:
 ```js
 str = str.replace(/(^|\s)[a-z]/g,function(f){return f.toUpperCase();});
