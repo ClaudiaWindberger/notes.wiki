@@ -1,4 +1,4 @@
-Before starting you will need the following command:
+Sass can't be directly interpreted by your browser, so it must first be converted, or compiled, to CSS before the browser can directly understand it.
 
 **sass main.scss main.css**
 
