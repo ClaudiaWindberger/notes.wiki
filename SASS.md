@@ -2,6 +2,10 @@ Sass can't be directly interpreted by your browser, so it must first be converte
 
 **sass main.scss main.css**
 
+The sass command above takes in two arguments:
+
+The input (main.scss)
+The location of where to place that output (main.css)
 
 # Nesting Selectors
 ```sass
