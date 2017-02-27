@@ -97,6 +97,13 @@ if (val <= 50 && val >= 25) {
 }
 ```
 
+##Check if value is a boolean
+```js
+if(typeof(variable) === "boolean"){
+  // variable is a boolean
+}
+```
+
 #Strings
 ##Quotes in a string:
 ```js
