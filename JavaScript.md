@@ -50,6 +50,16 @@ Math.random() * (max - min + 1)) + min
 Math.floor();
 ```
 
+##Check if number is even
+```js
+function isEven(value){
+    if (value%2 == 0)
+        return true;
+    else
+        return false;
+}
+```
+
 ##Comments
 // Small comment
 /* Long comment */
