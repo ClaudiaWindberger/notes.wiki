@@ -432,6 +432,15 @@ function myFunction() {
 ```
 Will return false
 
+##Run function on each element of array
+```js
+var a = ['a', 'b', 'c'];
+
+a.forEach(function(element) {
+    console.log(element);
+});
+```
+
 #Loops
 ##For loops
 Loop through all values of an array
