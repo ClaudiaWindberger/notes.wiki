@@ -417,6 +417,21 @@ var salad = veggies.join(" and ");
 console.log(salad); // "Celery and Radish and Carrot and Potato" 
 ```
 
+##Check if all elements in array match a certain condition
+Check if all the values in the ages array are 18 or over:
+```js
+var ages = [32, 33, 16, 40];
+
+function checkAdult(age) {
+    return age >= 18;
+}
+
+function myFunction() {
+    document.getElementById("demo").innerHTML = ages.every(checkAdult);
+}
+```
+Will return false
+
 #Loops
 ##For loops
 Loop through all values of an array
