@@ -119,6 +119,14 @@ if(typeof(variable) === "boolean"){
 }
 ```
 
+##Assigning values
+!NOTE: var a = b;
+If b changes at some point also a changes
+To avoid this:
+```js
+var copyOfMyArray = myArray.slice(0);
+```
+
 #Strings
 ##Quotes in a string:
 ```js
