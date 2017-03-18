@@ -136,3 +136,10 @@ From there it can then be merged into the master branch
 git push origin branch_name
 ```
 
+#USEFUL LINKS
+##Preview
+http://htmlpreview.github.io/
+
+##Host svg or other formats that are not supportet in preview
+https://rawgit.com/
+
