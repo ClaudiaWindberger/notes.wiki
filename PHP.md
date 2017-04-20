@@ -32,6 +32,13 @@ Why not using JavaScript? Because JS only runs in the browser and can only get i
 ?>
 ```
 
+## Data types can be used together in php
+```PHP
+$sum = 20 + "10"
+
+// Outputs 30
+```
+
 ## Math
 ```PHP
 <?php
