@@ -147,10 +147,10 @@ echo $myAssocArray['colour'];
 ## Multidimensional Arrays
 ```php
 $deck = array(array('2 of Diamonds', 2),
-                      array('5 of Diamonds', 5),
-                      array('7 of Diamonds', 7),
-                      array('9 of Diamonds', 9),
-                      );
+              array('5 of Diamonds', 5),
+              array('7 of Diamonds', 7),
+              array('9 of Diamonds', 9),
+              );
 echo 'You have the ' . $deck[3][0] . '!';
 ```
 
