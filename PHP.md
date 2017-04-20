@@ -49,6 +49,10 @@ You can also use comparison operators like <, !== etc.
 
 **Note: needs spacing - 8 > 5 not 8>5**
 
+## Operators
+Comparison: "<>" is another way of saying "!="
+Logical: you can use "and", "or", "xor" (either one or other, bot not both)
+
 ## Variables
 ```PHP
 $myName = "Beyonce";
