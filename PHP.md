@@ -18,6 +18,19 @@ Why not using JavaScript? Because JS only runs in the browser and can only get i
 </html>
 ```
 
+## Include external php file
+The only possible way is to include your PHP file above or below HTML tags like
+```PHP
+<?php include("filename.php");?>
+<?php require("filename.php");?>
+<?php include_once("filename.php");?>
+<?php require_once("filename.php");?>
+```
+Or with inline frame
+```
+<iframe src="external.php"></iframe>
+```
+
 ## Output
 ```PHP
     <?php
