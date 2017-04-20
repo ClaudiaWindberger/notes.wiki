@@ -55,6 +55,18 @@ $myName = "Beyonce";
 $myAge = 32;
 ```
 
+### To access a global variable within a function:
+```PHP
+global $name;
+```
+
+### Use one variable (value) to specify another variable's name
+```PHP
+$a = "hello";
+$hello = "Hi";
+echo $$a;  // Outputs "Hi" 
+```
+
 ## Comments
 ```PHP
 <?php
