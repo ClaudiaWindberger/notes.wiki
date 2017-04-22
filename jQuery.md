@@ -4,7 +4,7 @@ Link to a js file and include jquery before closing body tag
 <script src='js/main.js'></script>
 ```
 
-#Call a function when the page is ready
+# Call a function when the page is ready
 ```js
 function main(){
 }
@@ -18,7 +18,7 @@ $(document).ready(function() {
 });
 ```
 
-#Define a variable and select a class
+# Define a variable and select a class
 It is a common convention to name variables that hold jQuery selectors with a dollar sign $.
 ```js
   var $skillset = $(".skillset");
@@ -33,7 +33,7 @@ Select multiple classes
 $(".pink, .red").fadeTo("slow", 0);
 ```
 
-#Hide, show and toggle elements
+# Hide, show and toggle elements
 ```js
 $('.my-selector').hide();
 ```
@@ -46,38 +46,38 @@ $('.example-class').show();
 $('example-class').toggle();
 ```
 
-##Toggle a class
+## Toggle a class
 Second selector doesn't have a "." or "#"
 ```js
 $('.example-class').toggleClass('active')
 ```
 
-##SlideToggle
+## SlideToggle
 Animates the entry
 ```js
 $('.example-class').slideToggle(400);
 ```
 
-#Fade
-##FadeIn / fadeOut
+# Fade
+## FadeIn / fadeOut
 ```js
 $('.example-class').fadeIn(400);
 ```
 Within fadeIn's parentheses, we can specify how long we want the fade to last in milliseconds. 400 (0.4secs) is the default.
 
-##FadeTo
+## FadeTo
 Fades to a certain opacity
 ```js
 fadeTo('fast', 0.25);
 ```
 
-#slideDown / slideUp / slideToggle
+# slideDown / slideUp / slideToggle
 ```js
 $('div').slideDown("slow");
 ```
 !Note: slideToggle handy for opening menu
 
-#Animate
+# Animate
 The .animate() effect takes two inputs: the animation to perform, and the time in which to perform the animation. 
 Find first div and move it to right
 ```js
@@ -85,20 +85,20 @@ $('div').animate({left:'+=10px'},500);
 ```
 The += bit is just a shorthand for "take the existing number and add ten to it.
 
-#Events
-##Click
+# Events
+## Click
 ```js
 $('.example-class').on('click', function() {
   // execute the code here when .example-class is clicked.
 });
 ```
-##Mouseenter / mouseleave
+## Mouseenter / mouseleave
 ```js
 $('div').mouseenter(function() {
     $('div').hide();
 });
 ```
-##Hover
+## Hover
 ```js
 $("div").hover(function(){
     $(this).addClass("red");
@@ -116,14 +116,14 @@ $("div").hover(
 );
 ```
 
-##dblclick
+## dblclick
 ```js
 $("div").dblclick(function(){
     $(this).fadeOut("fast");
 }); 
 ```
 
-##keyDown / keyUp
+## keyDown / keyUp
 ```js
 $(document).keydown(function(){
   $("div").animate({left:"+=10px"}, 500);
@@ -155,14 +155,14 @@ $(document).keydown(function(key) {
 ```
 !Note: key.which returns which key was pressed
 
-###event.which
+### event.which
 ```js
 $("input").keydown(function(event){ 
     $("div").html("Key: " + event.which);
 });
 ```
 
-#This
+# This
 We can select the specific element we clicked on with the jQuery selector $(this).
 ```js
 $('.example-class').on('click', function() {
@@ -170,7 +170,7 @@ $('.example-class').on('click', function() {
 });
 ```
 
-#Next
+# Next
 Select elements that are next to another element. Hide item two when clicking on item one:
 ```html
 <div class='item-one'> ... </div>
@@ -180,31 +180,31 @@ Select elements that are next to another element. Hide item two when clicking on
 $('.item-one').next().hide();
 ```
 
-#Change text of an element
+# Change text of an element
 ```js
 $('.my-selector').text('Hello world!');
 ```
 
-#Create new HTML element
+# Create new HTML element
 Define a variable but instead of assigning it to element, create new element
 ```js
 $p = $("<p>I'm a new paragraph!</p>");
 ```
 
-##Inserting newly created element
+## Inserting newly created element
 .append() inserts the specified element as the last child of the target element. .prepend() inserts the specified element as the first child of the target element.
 ```js
 $(".info").append("<p>Stuff!</p>");
 $(".info").prepend("<p>Stuff!</p>");
 ```
 
-##Add before or after a specific element
+## Add before or after a specific element
 (not as child)
 ```js
 $('target').after('<tag>To add</tag>');
 ```
 
-#Move elements around
+# Move elements around
 Move the paragraph after the div
 ```js
 var $paragraph = $("p"); // existing element
@@ -217,48 +217,48 @@ Move your target2 element from your left-well to your right-well.
 $("#target4").appendTo("#left-well");
 ```
 
-#Empty and remove an element
+# Empty and remove an element
 .empty() deletes an element's content and all its descendants. 
 .remove() deletes the element itself.
 ```js
 .remove($paragraph);
 ```
 
-#Clone an element
+# Clone an element
 For example, if we wanted to copy target2 from our left-well to our right-well, we would use:
 ```js
 $("#target2").clone().appendTo("#right-well");
 ```
 
-#Add and remove class
+# Add and remove class
 ```js
 $("#text").addClass("highlighted");
 ```
 You aren't selecting anything, you are modifying your element. This means that you do not need # or . before your class.
 
-##Toggle class
+## Toggle class
 ```js
 $("#text").toggleClass("highlighted");
 ```
 
-#Changing style
-##Changing width / height
+# Changing style
+## Changing width / height
 ```js
 $("div").height("100px");
 ```
 
-##Changing general CSS
+## Changing general CSS
 ```js
  $("div").css("background-color","#008800");
 ```
 
-##Adjust properties of an element
+## Adjust properties of an element
 Disable button (grey out)
 ```js
 $("button").prop("disabled", true);
 ```
 
-##Changing content
+## Changing content
 .html() can be used to set the contents of the first element match it finds.
 ```js
 $('div').html("I love jQuery!");
@@ -277,7 +277,7 @@ Get the value of a users input and store it in a variable
 var toAdd = $("input[name=checkListItem]").val();
 ```
 
-##Change an element that has been added with a function
+## Change an element that has been added with a function
 You've created an element earlier (item):
 ```js
 $(".list").append("<div class = "item">" + someVariable +"</div>");
@@ -290,7 +290,7 @@ It looks for elements when loading the document - at that time the element doesn
 
 For this, we'll need a new event handler: .on(). You can think of .on() as a general handler that takes the event, its selector, and an action as inputs.
 
-###.on
+### .on
 ```js
 $(document).on('event', 'selector', function() {
     Do something!
@@ -303,7 +303,7 @@ $(document).on("click", ".item", function(){
 });
 ```
 
-#Focus
+# Focus
 An element has focus when we click on it or tab over to it. Often used for forms.
 ```html
 <form>
@@ -316,81 +316,81 @@ $("input").focus(function(){
 });
 ```
 
-#Targeting
+# Targeting
 
-##Targeting parent of an element
+## Targeting parent of an element
 ```js
 $("#mydiv").parent().css("background-color", "red");
 ```
 
-##Targeting child of an element
+## Targeting child of an element
 ```js
 $("#mydiv").children().css("color", "blue")
 ```
 
-##Targeting specific child
+## Targeting specific child
 ```js
 $(".target:nth-child(3)").addClass("animated bounce");
 ```
 
-##Targeting even numbered elements
+## Targeting even numbered elements
 ```js
 $(".target:odd").addClass("animated shake");
 ```
 
-#jQuery UI
+# jQuery UI
 A collection of widgets
 include it:
 ```html
 <link type="text/css" href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/themes/base/jquery-ui.css" rel="stylesheet" />
 <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
 ```
-##Explode
+## Explode
 ```js
 $(this).effect("explode");
 ```
 
-##Bounce
+## Bounce
 ```js
 $('div').effect('bounce', {times:2}, 200);
 ```
 
-##Slide
+## Slide
 The common slide effect would just be up and down
 ```js
 $(this).effect("slide", {times:3}, 500);
 ```
 
-##Accordion
+## Accordion
 Easy slide effect (for opening menu)
 Already formated and ready
 ```js
 $("#menu").accordion({collapsible: true, active: false});
 ```
 
-##Draggable
+## Draggable
 ```js
 $("#car").draggable();
 ```
 
-##Resizable
+## Resizable
 ```js
 $("div").resizable();
 ```
 
-##Selectable
+## Selectable
 ```js
 $("ol").selectable();
 ```
 Very useful on ol's
 
-##Sortable
+## Sortable
 With drag and drop
 ```js
 $("ol").sortable();
 ```
 
-##Autocomplete
+## Autocomplete
 ```html
 <div class="ui-widget">
   <label for="tags">Tags: </label>
@@ -412,7 +412,7 @@ $( function() {
   } );
 ```
 
-##Checkboxradio
+## Checkboxradio
 formats all boxes
 ```js
 $( function() {
@@ -420,7 +420,7 @@ $( function() {
   } );
 ```
 
-##Datepicker
+## Datepicker
 ```html
 <p>Date: <input type="text" id="datepicker"></p>
 ```
@@ -430,7 +430,7 @@ $( function() {
   } );
 ```
 
-##Dialog
+## Dialog
 Opens draggable and closable overlaying window
 ```html
 <div id="dialog" title="Basic dialog">
@@ -443,7 +443,7 @@ $( function() {
   } );
 ```
 
-##Menu
+## Menu
 Transforms a list into nested menu
 ```html
 <ul id="menu">
@@ -481,7 +481,7 @@ $( function() {
   } );
 ```
 
-##Slider
+## Slider
 Can be moved
 ```html
 <div id="slider"></div>
@@ -492,7 +492,7 @@ Can be moved
   } );
 ```
 
-#Spinner
+# Spinner
 Click up and down to select a number
 ```html
 <p>
@@ -504,7 +504,7 @@ Click up and down to select a number
 var spinner = $( "#spinner" ).spinner();
 ```
 
-##Tabs
+## Tabs
 ```html
 <div id="tabs">
   <ul>
@@ -525,7 +525,7 @@ var spinner = $( "#spinner" ).spinner();
   } );
 ```
 
-##Tooltip
+## Tooltip
 Information box when hovering over an element
 ```html
 <p><label for="age">Your age:</label><input id="age" title="We ask for your age only for statistical purposes."></p>
