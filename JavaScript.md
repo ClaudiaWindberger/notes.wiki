@@ -1,4 +1,4 @@
-#Basics
+# Basics
 Link to a js file and include jquery before closing body tag
 ```html
 <script src='https://code.jquery.com/jquery-3.1.0.min.js'></script>
@@ -11,24 +11,24 @@ var myNumber = 5;
 var myBoolean = true;
 
 
-##Print
+## Print
 ```js
 console.log("Name: " + myString);
 ```
 If instead of print you just want to save result use "return"
 !NOTE When a return statement is reached, the execution of the current function stops and control returns to the calling location.
 
-##Create pop up
+## Create pop up
 ```js
 alert('Hello JavaScript!');
 ```
 
-##Select a class from HTML
+## Select a class from HTML
 ```js
 var header = document.getElementsByClassName('example-class-name');
 ```
 
-##Random
+## Random
 Random number between 0 and 1
 ```js
 Math.random();
@@ -45,12 +45,12 @@ Random number between min and max
 Math.random() * (max - min + 1)) + min
 ```
 
-##Round down
+## Round down
 ```js
 Math.floor();
 ```
 
-##Check if number is even
+## Check if number is even
 ```js
 function isEven(value){
     if (value%2 == 0)
@@ -60,11 +60,11 @@ function isEven(value){
 }
 ```
 
-##Comments
+## Comments
 // Small comment
 /* Long comment */
 
-##If true
+## If true
 ```js
 var needCoffee = true;
 if (needCoffee) {
@@ -74,7 +74,7 @@ if (needCoffee) {
 }
 ```
 
-##Comparisons
+## Comparisons
 "==="
 "!=="
 
@@ -107,19 +107,19 @@ if (val <= 50 && val >= 25) {
 }
 ```
 
-##Check if value is a number
+## Check if value is a number
 ```js
 isNaN(val)
 ```
 
-##Check if value is a boolean
+## Check if value is a boolean
 ```js
 if(typeof(variable) === "boolean"){
   // variable is a boolean
 }
 ```
 
-##Assigning values
+## Assigning values
 !NOTE: var a = b;
 If b changes at some point also a changes
 To avoid this:
@@ -127,8 +127,8 @@ To avoid this:
 var copyOfMyArray = myArray.slice(0);
 ```
 
-#Strings
-##Quotes in a string:
+# Strings
+## Quotes in a string:
 ```js
 var sampleStr = "Alan said, \"Peter is learning JavaScript\".";
 ```
@@ -139,7 +139,7 @@ myStr = "Job";
 ``` 
 !NOTE: Unlike strings, the entries of arrays are mutable and can be changed freely.
 
-##Look for strings or string patterns (expressions)
+## Look for strings or string patterns (expressions)
 We want to find the word "the" in the string "The dog chased the cat", we could use the following regular expression: 
 
 ```js
@@ -155,7 +155,7 @@ var theCount = testString.match(expression).length;
 g means global, which causes the pattern to return all matches in the string, not just the first one.
 i means that we want to ignore the case (uppercase or lowercase)
 
-##Find numbers with regular expressions
+## Find numbers with regular expressions
 With the digit selector "/d" we can find one digit in a string
 Appending a plus sign (+) after the selector, allows this regular expression to match one or more digits.
 
@@ -163,7 +163,7 @@ Appending a plus sign (+) after the selector, allows this regular expression to 
 var expression = /\d+/g;
 ```
 
-##Find white space in a string
+## Find white space in a string
 We can also use regular expression selectors like \s to find whitespace in a string.
 
 The whitespace characters are " " (space), \r (the carriage return), \n (newline), \t (tab), and \f (the form feed).
@@ -172,7 +172,7 @@ The whitespace characters are " " (space), \r (the carriage return), \n (newline
 var expression = /\s+/g;  
 ```
 
-##Invert a regular expression
+## Invert a regular expression
 You can invert any match by using the uppercase version of the regular expression selector.
 For example, \s will match any whitespace, and \S will match anything that isn't whitespace.
 
@@ -181,7 +181,7 @@ var expression = /\S/g;
 ```
 Finds non-space characters
 
-##Substring and substr
+## Substring and substr
 substr (MDN) takes parameters as (from, length).
 substring (MDN) takes parameters as (from, to).
 ```js
@@ -194,7 +194,7 @@ var anyString = 'Mozilla';
 var anyString4 = anyString.substring(anyString.length - 4); // Displays 'illa' the last 4 characters
 ```
 
-##Slice a string
+## Slice a string
 ```js
 var str1 = 'The morning is upon us.', // the length of str1 is 23.
     str2 = str1.slice(1, 8), // OUTPUT: he morn
@@ -203,7 +203,7 @@ var str1 = 'The morning is upon us.', // the length of str1 is 23.
 ```
 str.slice(4, -2) extracts the fifth character through the third to last character in the string.
 
-#Switch statement
+# Switch statement
 For more readability with long else ifs
 
 ```js
@@ -238,7 +238,7 @@ switch(val) {
 }
 ```
 
-##Indexof (check how many chars of one string match another)
+## Indexof (check how many chars of one string match another)
 ```js
 'Blue Whale'.indexOf('Blue');     // returns  0
 'Blue Whale'.indexOf('Blute');    // returns -1
@@ -261,7 +261,7 @@ console.log(anyString.lastIndexOf('w'));
 // logs 10
 ```
 
-#Functions
+# Functions
 ```js
 var calculatorOn = false;
 
@@ -282,54 +282,54 @@ pressPowerButton();
 // Output: Calculator turning off.
 ```
 
-#Arrays
+# Arrays
 ```js
 var bucketList = ['Rappel into a cave', 'Take a falconry class', 'Learn to juggle'];
 ```
 
-##Print a character of a string - same as array
+## Print a character of a string - same as array
 ```js
 var hello = 'Hello World';
 console.log(hello[6]);
 // Output: W
 ```
 
-##Get length of array
+## Get length of array
 ```js
 console.log(bucketList.length);
 ```
 
-##Push new items to end of array
+## Push new items to end of array
 ```js
 var bucketList = ['item 0', 'item 1', 'item 2'];
 
 bucketList.push('item 3', 'item 4');
 ```
 
-##Push new items to beginning of array
+## Push new items to beginning of array
 ```js
 ourArray.unshift("Happy"); 
 ```
 
-##Delete last item from array
+## Delete last item from array
 ```js
 var bucketList = ['item 0', 'item 1', 'item 2'];
 
 bucketList.pop();
 ```
 
-##Delete first item from array
+## Delete first item from array
 ```js
 bucketList.shift();
 ```
 
-##Slice arrays
+## Slice arrays
 ```js
 var fruits = ['Banana', 'Orange', 'Lemon', 'Apple', 'Mango'];
 var citrus = fruits.slice(1, 3); // ['Orange','Lemon']
 ```
 
-##Splice (add or remove element in certain position)
+## Splice (add or remove element in certain position)
 ```js
 array.splice(start)
 array.splice(start, deleteCount)
@@ -347,7 +347,7 @@ And remove it again
 myFish.splice(2, 1); 
 ```
 
-##Maps (Go through every value in an array within function)
+## Maps (Go through every value in an array within function)
 The function will perform the return for every value in the array
 ```js
 var oldArray = [1, 2, 3];
@@ -357,7 +357,7 @@ var timesFour = oldArray.map(function(val){
 console.log(timesFour); // returns [4, 8, 12]
 ```
 
-##Filter
+## Filter
 The filter method is used to iterate through an array and filter out elements where a given condition is not true.
 
 In the new array only keep elements that are not 5:
@@ -367,7 +367,7 @@ array = array.filter(function(val) {
 });
 ```
 
-##Only keep non falsy characters
+## Only keep non falsy characters
 falsy = Booleans (false, null, 0, "", undefined, and NaN)
 ```js
  var myArray = arr.filter(function(val){ 
@@ -375,24 +375,24 @@ falsy = Booleans (false, null, 0, "", undefined, and NaN)
   });
 ```
 
-##Only keep A-Z and numbers in a string
+## Only keep A-Z and numbers in a string
 ```js
  var Result = string.replace(/[^A-Za-z0-9]/g, '');
 ```
 
-##Remove Duplicates
+## Remove Duplicates
 ```js
     var unique = myArray.filter(function(elem, index, self) {
     return index == self.indexOf(elem);
 });
 ```
 
-##Turn first character of string to uppercase:
+## Turn first character of string to uppercase:
 ```js
 str = str.replace(/(^|\s)[a-z]/g,function(f){return f.toUpperCase();});
 ```
 
-##Sort
+## Sort
 Sort from small to large
 ```js
 var array = [1, 12, 21, 2];
@@ -401,31 +401,31 @@ array.sort(function(a, b) {
 });
 ```
 
-##Reverse
+## Reverse
 ```js
 var myArray = [1, 2, 3];
 myArray.reverse();
 ```
 
-##Merge arrays
+## Merge arrays
 ```js
 newArray = oldArray.concat(otherArray);
 ```
 
-##Split string into array
+## Split string into array
 Split after every "s"
 ```js
 var array = string.split('s');
 ```
 
-##Join arrays to string
+## Join arrays to string
 ```js
 var veggies = ["Celery", "Radish", "Carrot", "Potato"];
 var salad = veggies.join(" and ");
 console.log(salad); // "Celery and Radish and Carrot and Potato" 
 ```
 
-##Check if all elements in array match a certain condition
+## Check if all elements in array match a certain condition
 Check if all the values in the ages array are 18 or over:
 ```js
 var ages = [32, 33, 16, 40];
@@ -440,7 +440,7 @@ function myFunction() {
 ```
 Will return false
 
-##Run function on each element of array
+## Run function on each element of array
 ```js
 var a = ['a', 'b', 'c'];
 
@@ -449,8 +449,8 @@ a.forEach(function(element) {
 });
 ```
 
-#Loops
-##For loops
+# Loops
+## For loops
 Loop through all values of an array
 
 ```js
@@ -466,7 +466,7 @@ for (var i = 0; i < animals.length; i++) {
 // Sea Lion
 ```
 
-##Compare two arrays for a matching value
+## Compare two arrays for a matching value
 ```js
 var myPlaces = ['Paris', 'New York', 'Barcelona'];
 var friendPlaces = ['Rome', 'Chicago', 'Paris'];
@@ -480,7 +480,7 @@ for (var i = 0; i < myPlaces.length; i++) {
   }
 }
 ```
-##While loop
+## While loop
 Loop until condition is true - then stop
 Example: Draw a random card until you got spade
 ```js
@@ -494,7 +494,7 @@ while(currentCard !== "Spade"){
       }
 ```
 
-#OBJECTS
+# OBJECTS
 Objects are similar to arrays, except that instead of using indexes to access and modify their data, you access the data in objects through what are called properties.
 ```js
 var cat = {
@@ -504,7 +504,7 @@ var cat = {
   "enemies": ["Water", "Dogs"]
 };
 ```
-##Accessing objects
+## Accessing objects
 ```js
 var myObj = {
   prop1: "val1",
@@ -534,7 +534,7 @@ var breed = dogs[myDog];
 console.log(breed);// "Doberman"
 ```
 
-##Changing object properties / add a new property
+## Changing object properties / add a new property
 ```js
 var myDog = {
   "name": "Coder",
@@ -544,12 +544,12 @@ myDog["name"] = "Happy Coder";
 ```
 In the same way you can add a new property
 
-##Delete a property
+## Delete a property
 ```js
 delete myDog["tails"];
 ```
 
-##Check if property exists
+## Check if property exists
 ```js
 var myObj = {
   top: "hat",
@@ -559,7 +559,7 @@ myObj.hasOwnProperty("top");    // true
 myObj.hasOwnProperty("middle"); // false
 ```
 
-##JSON (nested objects)
+## JSON (nested objects)
 A data interchange format used to store data.
 Additional objects need to be seperated by comma.
 ```js
@@ -587,7 +587,7 @@ var myMusic = [
 ];
 ```
 
-###Accessing nested properties
+### Accessing nested properties
 ```js
 var ourStorage = {
   "desk": {
@@ -604,7 +604,7 @@ var ourStorage = {
 ourStorage.cabinet["top drawer"].folder2;  // "secrets"
 ```
 
-##Looping through nested properties
+## Looping through nested properties
 ```js
 var arr = [
   [1,2], [3,4], [5,6]
@@ -616,7 +616,7 @@ for (var i=0; i < arr.length; i++) {
 }
 ```
 
-##Construct objects with function
+## Construct objects with function
 Instead of
 ```js
 var car = {
@@ -635,7 +635,7 @@ var Car = function() {
 ```
 A constructor function is given a capitalized name to make it clear that it is a constructor.
 
-###Add new properties to the constructor
+### Add new properties to the constructor
 Now we don't need to repeat all properties when creating a new object. We can just call the function:
 ```js
 var myCar = new Car();
@@ -653,7 +653,7 @@ It can now be treated like any other object. For example we want to add an addit
 myCar.nickname = "car";
 ```
 
-###I want to choose the values individually
+### I want to choose the values individually
 Just add parameters:
 ```js
 var Car = function(wheels, seats, engines) {
