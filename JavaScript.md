@@ -449,6 +449,7 @@ a.forEach(function(element) {
 });
 ```
 
+
 # Loops
 ## For loops
 Loop through all values of an array
@@ -492,6 +493,18 @@ while(currentCard !== "Spade"){
   		var randomNumber = Math.floor(Math.random() * 3);
   		currentCard = cards[randomNumber];
       }
+```
+
+## Looping through nested properties
+```js
+var arr = [
+  [1,2], [3,4], [5,6]
+];
+for (var i=0; i < arr.length; i++) {
+  for (var j=0; j < arr[i].length; j++) {
+    console.log(arr[i][j]);
+  }
+}
 ```
 
 # OBJECTS
@@ -602,18 +615,6 @@ var ourStorage = {
   }
 };
 ourStorage.cabinet["top drawer"].folder2;  // "secrets"
-```
-
-## Looping through nested properties
-```js
-var arr = [
-  [1,2], [3,4], [5,6]
-];
-for (var i=0; i < arr.length; i++) {
-  for (var j=0; j < arr[i].length; j++) {
-    console.log(arr[i][j]);
-  }
-}
 ```
 
 ## Construct objects with function
