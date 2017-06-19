@@ -83,6 +83,16 @@ Equivalent CSS:
 }
 ```
 
+Or just use it for different class name variations:
+```sass
+.btn{
+    color:black;
+    &-info{
+        color:white;
+    }
+}
+```
+
 # MIXINs
 Lets you make groups of CSS that you want to reuse:
 
