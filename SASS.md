@@ -122,6 +122,19 @@ Equivalent CSS:
   -o-backface-visibility: hidden;
 }
 ```
+## @content - allow to pass a content block
+Helpful with media queries - define it only once.
+```sass
+@mixin media($width) {
+  @media only screen and (max-width: $width) {
+    @content;
+  }
+}
+
+@include media(320px) {
+  background: red;
+}
+```
 
 ## Define the value later
 ```sass
