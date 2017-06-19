@@ -277,7 +277,7 @@ Equivalent CSS:
 
 # FUNCTIONS AND OPERATIONS
 
-##Define functions
+## Define functions
 ```sass
 @function divide($a, $b) {
   @return ($a / $b);
