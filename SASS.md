@@ -361,7 +361,7 @@ Instead of giving an element two classes in the HTML. For example you have .btn 
 ## Placeholder classes
 If you never use it in the HTML - just use it for extend
 ```scss
- a%drink {
+ %drink {
     font-size: 2em;
     background-color: $lemon-yellow;
  }
