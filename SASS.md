@@ -336,7 +336,8 @@ Above code imports the file "_placeholders" from the folder "helper"
 Note: If the import has media queries it will behave as normal CSS import
 
 ## Extend
-Instead of giving an element two classes in the HTML
+Instead of giving an element two classes in the HTML. For example you have .btn and then different variations that share all values of btn.
+
 ```scss
 .lemonade {
   border: 1px yellow;
