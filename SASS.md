@@ -145,7 +145,16 @@ Helpful with media queries - define it only once.
   background: red;
 }
 ```
-
+Background:
+```sass
+$breakpoints: (
+  'xs': 0,
+  'sm': 576px,
+  'md': 768px,
+  'lg': 992px,
+  'xl': 1200px
+);
+```
 ## Define the value later
 ```sass
 @mixin backface-visibility($visibility) {
