@@ -278,8 +278,9 @@ Equivalent CSS:
 # FUNCTIONS AND OPERATIONS
 
 ## Define functions
+note: you can set a default value for a variable
 ```sass
-@function divide($a, $b) {
+@function divide($a, $b: $max-width) {
   @return ($a / $b);
 }
 
