@@ -276,6 +276,18 @@ Equivalent CSS:
 ```
 
 # FUNCTIONS AND OPERATIONS
+
+##Define functions
+```sass
+@function divide($a, $b) {
+  @return ($a / $b);
+}
+
+.test{
+  line-height: divide(32px, 16px);
+}
+```
+
 ## Fade-out / Fade-in
 ```scss
 $color: rgba(39, 39, 39, 0.5);
