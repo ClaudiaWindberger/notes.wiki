@@ -341,6 +341,22 @@ $list: (orange, purple, teal);
 ```
 item is set to each item in list - so it's just a placeholder
 
+Also more values are possible:
+```sass
+$themes: (
+   'light': #fff,
+   'dark': #000,
+);
+```
+
+```sass
+@each $theme, $color in $themes {
+   .icn-#{$theme} {
+   color: $color;
+   }
+}
+```
+
 ## For Loops
 For loops in Sass can be used to style numerous elements or assigning properties all at once.
 ```scss
