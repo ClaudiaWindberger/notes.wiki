@@ -346,12 +346,12 @@ $total: 10; //Number of .ray divs in our html
 ```
 ```scss
 @for $i from 1 through $total {
-  .ray:nth-child(#{$i}) {
+  .box#{$i} {
     background: blue;
    }
 }
 ```
-Would set 10 childs to blue - the from value gets assigned to $i and increased until it reaches through value.
+Would set .box-1, .box-2 etc to blue - the from value gets assigned to $i and increased until it reaches through value.
 
 ## If
 ```scss
