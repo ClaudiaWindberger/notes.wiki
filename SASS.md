@@ -434,3 +434,11 @@ If you never use it in the HTML - just use it for extend
   //more rules
  }
 ```
+
+# Debugging
+To make debugging easier, include error cases in your ifs
+```sass
+@if $value == NULL {
+   @error "not a valid breakpoint name";
+}
+```
