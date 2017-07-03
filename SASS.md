@@ -442,3 +442,7 @@ To make debugging easier, include error cases in your ifs
    @error "not a valid breakpoint name";
 }
 ```
+If you replace with @warning the CSS will still work but will output the warning in the console
+
+# Sourcemaps
+Once enabled in Chrome dev tools you see what scss file the classes are in - by clicking on it you can open it straight there
