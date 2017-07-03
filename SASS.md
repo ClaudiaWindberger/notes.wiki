@@ -65,6 +65,35 @@ You can also create a list mad up of lists (MAP):
 (key1: value1, key2: value2)
 ```
 
+# Storing values in maps
+Example: store breakpoints
+```sass
+$breakpoints: (
+   's': 575px,
+   'm': 768p,
+);
+```
+
+Retrieve values:
+```sass
+@mixin mq ($break) {
+   $value: map-get ($breakpoints, $break);
+   $m: map-get ($breakpoints, 'm');
+
+   @if $value < $s {
+   @media (max-width: $value){
+      @content;
+      }
+   }
+   @else { 
+   @media (min-width: $value){
+      @content;
+      }
+   }
+}
+```
+
+
 # Pseudo elements
 & specifies where a parent selector should be inserted:
 
