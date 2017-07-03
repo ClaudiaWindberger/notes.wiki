@@ -351,7 +351,7 @@ $total: 10; //Number of .ray divs in our html
    }
 }
 ```
-Would set 10 childs to blue
+Would set 10 childs to blue - the from value gets assigned to $i and increased until it reaches through value.
 
 ## If
 ```scss
