@@ -339,6 +339,8 @@ $list: (orange, purple, teal);
   }
 }
 ```
+item is set to each item in list - so it's just a placeholder
+
 ## For Loops
 For loops in Sass can be used to style numerous elements or assigning properties all at once.
 ```scss
