@@ -1,9 +1,9 @@
 # Basics
-`html
+```html
 <div id="app">
   {{ message }}
 </div>
-`
+```
 
 ```js
 ```
