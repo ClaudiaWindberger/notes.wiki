@@ -23,7 +23,7 @@ const panda = <img src="images/panda.jpg" alt="panda" width="500px" height="500p
 ```
 
 ## Nested elements
-If it's more than one line it needs to be in brackets:
+If it's more than one line it needs to be in brackets. It also must be wrapped in one overall element. In this case <a>.
 ```js
  const theExample = (
    <a href="https://www.example.com">
