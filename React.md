@@ -18,6 +18,6 @@ const myTeam = {
 ```
 
 ## Attributes
-```
+```js
 const panda = <img src="images/panda.jpg" alt="panda" width="500px" height="500px" />;
 ```
