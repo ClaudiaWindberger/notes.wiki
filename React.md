@@ -21,3 +21,15 @@ const myTeam = {
 ```js
 const panda = <img src="images/panda.jpg" alt="panda" width="500px" height="500px" />;
 ```
+
+## Nested elements
+If it's more than one line it needs to be in brackets:
+```js
+ const theExample = (
+   <a href="https://www.example.com">
+     <h1>
+       Click me!
+     </h1>
+   </a>
+ );
+```
