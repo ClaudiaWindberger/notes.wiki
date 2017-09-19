@@ -42,3 +42,18 @@ import ReactDOM from 'react-dom';
 
 ReactDOM.render(<h1>Hello world</h1>, document.getElementById('app'));
 ```
+
+### Passing a variable to render
+```
+const toDoList = (
+  <ol>
+    <li>Learn React</li>
+    <li>Become a Developer</li>
+  </ol>
+);
+
+ReactDOM.render(
+  toDoList, 
+  document.getElementById('app')
+);
+```
