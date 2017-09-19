@@ -35,6 +35,7 @@ If it's more than one line it needs to be in brackets. It also must be wrapped i
 ```
 
 ## Render react
+The first argument is appended to whatever element is selected by the second argument.
 ```js
 import React from 'react';
 import ReactDOM from 'react-dom';
