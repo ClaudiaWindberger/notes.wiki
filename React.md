@@ -5,6 +5,7 @@ That means that a JSX element can be saved in a variable, passed to a function, 
 
 ```js
 const navBar = <nav>I am a nav bar</nav>;```
+
 ```js
 const myTeam = {
   center: <li>Benzo Walli</li>,
