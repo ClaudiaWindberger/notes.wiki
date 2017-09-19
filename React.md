@@ -1,0 +1,12 @@
+In react we use JFX elements which are html elements within a JS file. If a JavaScript file contains JSX code, then that file will have to be compiled. That means that before the file reaches a web browser, a JSX compiler will translate any JSX into regular JavaScript.
+
+# Basics
+That means that a JSX element can be saved in a variable, passed to a function, stored in an object or array...
+`const navBar = <nav>I am a nav bar</nav>;`
+`const myTeam = {
+  center: <li>Benzo Walli</li>,
+  powerForward: <li>Rasha Loa</li>,
+  smallForward: <li>Tayshaun Dasmoto</li>,
+  shootingGuard: <li>Colmar Cumberbatch</li>,
+  pointGuard: <li>Femi Billon</li>
+};`
