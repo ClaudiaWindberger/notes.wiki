@@ -44,7 +44,7 @@ ReactDOM.render(<h1>Hello world</h1>, document.getElementById('app'));
 ```
 
 ### Passing a variable to render
-```
+```js
 const toDoList = (
   <ol>
     <li>Learn React</li>
