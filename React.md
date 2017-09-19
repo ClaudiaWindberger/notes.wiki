@@ -4,7 +4,8 @@ In react we use JFX elements which are html elements within a JS file. If a Java
 That means that a JSX element can be saved in a variable, passed to a function, stored in an object or array...
 
 ```js
-const navBar = <nav>I am a nav bar</nav>;```
+const navBar = <nav>I am a nav bar</nav>;
+```
 
 ```js
 const myTeam = {
@@ -13,4 +14,5 @@ const myTeam = {
   smallForward: <li>Tayshaun Dasmoto</li>,
   shootingGuard: <li>Colmar Cumberbatch</li>,
   pointGuard: <li>Femi Billon</li>
-};```
+};
+```
