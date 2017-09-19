@@ -69,3 +69,11 @@ Must include the /
 ```
  <br />
 ```
+
+## Everything inside {} will be treated as regular JS
+```js
+ReactDOM.render(
+  <h1>{2 + 3}</h1>,
+  document.getElementById('app')
+);
+```
