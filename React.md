@@ -57,3 +57,9 @@ ReactDOM.render(
   document.getElementById('app')
 );
 ```
+
+## Class vs className
+Class is a reserved word in JS so you need to use className
+```js
+<h1 className="big">Hey</h1>
+```
