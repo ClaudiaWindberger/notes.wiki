@@ -63,3 +63,9 @@ Class is a reserved word in JS so you need to use className
 ```js
 <h1 className="big">Hey</h1>
 ```
+
+## Self closing tags
+Must include the /
+```
+ <br />
+```
