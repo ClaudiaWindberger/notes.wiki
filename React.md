@@ -129,3 +129,4 @@ if (coinToss() === 'heads') {
   img = <img src={pics.doggy} />;
 }
 ```
+OR A MORE COMPACT WAY:
