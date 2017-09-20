@@ -114,9 +114,9 @@ const owl = (
 ## Conditional Statements
 NOTE: You can not inject an if statement into a JSX expression.
 Write the if statement outside the expression:
+
 ```js
 let message;
-
 if (user.age >= drinkingAge) {
   message = (
     <h1>
@@ -130,7 +130,6 @@ if (user.age >= drinkingAge) {
     </h1>
   );
 }
-
 ReactDOM.render(
   message, 
   document.getElementById('app')
