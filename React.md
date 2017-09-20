@@ -146,3 +146,6 @@ const tasty = (
   </ul>
 );
 ```
+
+## Maps
+Retrieve information from an array:
