@@ -173,7 +173,5 @@ Not all lists need to have keys. A list needs keys if either of the following ar
 
 ## Keys in loops
 ```js
-const peopleLis = people.map((person, i) => <li key={'person_' + i}>{person}</li>
-  // expression goes here:
-);
+const peopleLis = people.map((person, i) => <li key={'person_' + i}>{person}</li>);
 ```
