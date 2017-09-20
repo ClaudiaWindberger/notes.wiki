@@ -146,6 +146,7 @@ const tasty = (
   </ul>
 );
 ```
+# Lists
 
 ## Maps
 Retrieve information from an array:
@@ -168,4 +169,11 @@ Not all lists need to have keys. A list needs keys if either of the following ar
   <li key="li-02">Example2</li>
   <li key="li-03">Example3</li>
 </ul>
+```
+
+## Keys in loops
+```js
+const peopleLis = people.map((person, i) => <li key={'person_' + i}>{person}</li>
+  // expression goes here:
+);
 ```
