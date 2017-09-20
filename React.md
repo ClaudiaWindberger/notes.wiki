@@ -116,22 +116,16 @@ NOTE: You can not inject an if statement into a JSX expression.
 Write the if statement outside the expression:
 
 ```js
-let message;
-if (user.age >= drinkingAge) {
-  message = (
-    <h1>
-      Hey, check out this alcoholic beverage!
-    </h1>
-  );
+const pics = {
+  kitty: 'https://s3.amazonaws.com/codecademy-content/courses/React/react_photo-kitty.jpg',
+  doggy: 'https://s3.amazonaws.com/codecademy-content/courses/React/react_photo-puppy.jpeg'
+};
+let img;
+
+// if/else statement begins here:
+if (coinToss() === 'heads') {
+  img = <img src={pics.kitty} />;
 } else {
-  message = (
-    <h1>
-      Hey, check out these earrings I got at Claire's!
-    </h1>
-  );
+  img = <img src={pics.doggy} />;
 }
-ReactDOM.render(
-  message, 
-  document.getElementById('app')
-);
 ```
