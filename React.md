@@ -79,8 +79,10 @@ ReactDOM.render(
 ```
 
 ## Accessing variables from outside a JSX expression
+```js
 const name = 'Gerdo';
 const greeting = <p>Hello, {name}!</p>;
+```
 
 ### Accessing objects
 It is very common to store attributes in objects:
