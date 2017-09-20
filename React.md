@@ -149,3 +149,8 @@ const tasty = (
 
 ## Maps
 Retrieve information from an array:
+```js
+const strings = ['Home', 'Shop', 'About Me'];
+const listItems = strings.map(string => <li>{string}</li>);
+<ul>{listItems}</ul>
+```
