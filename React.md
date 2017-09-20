@@ -133,3 +133,16 @@ OR A MORE COMPACT WAY:
 ```js
 const img = <img src={pics[coinToss() === 'heads' ? 'kitty' : 'doggy']} />;
 ```
+IF THERE IS NO ELSE IF:
+If condition is true it will run, else won't do anything
+```js
+const tasty = (
+  <ul>
+    <li>Applesauce</li>
+    { !baby && <li>Pizza</li> }
+    { age > 15 && <li>Brussels Sprouts</li> }
+    { age > 20 && <li>Oysters</li> }
+    { age > 25 && <li>Grappa</li> }
+  </ul>
+);
+```
