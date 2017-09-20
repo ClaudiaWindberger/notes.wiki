@@ -106,7 +106,10 @@ const owl = (
 );
 ```
 
-# Event Listeners
+## Event Listeners
 ```js
 <img onClick={myFunc} />
 ```
+
+## Conditional Statements
+NOTE: You can not inject an if statement into a JSX expression.
