@@ -130,3 +130,6 @@ if (coinToss() === 'heads') {
 }
 ```
 OR A MORE COMPACT WAY:
+```js
+const img = <img src={pics[coinToss() === 'heads' ? 'kitty' : 'doggy']} />;
+```
