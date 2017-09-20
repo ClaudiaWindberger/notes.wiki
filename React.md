@@ -174,3 +174,9 @@ Not all lists need to have keys. A list needs keys if either of the following ar
 ```js
 const peopleLis = people.map((person, i) => <li key={'person_' + i}>{person}</li>);
 ```
+
+# Components
+Get the React library:
+```js 
+import React from 'react';
+```
