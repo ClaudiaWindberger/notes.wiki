@@ -146,7 +146,6 @@ const tasty = (
   </ul>
 );
 ```
-# Lists
 
 ## Maps
 Retrieve information from an array:
