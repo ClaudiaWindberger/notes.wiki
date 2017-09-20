@@ -105,3 +105,8 @@ const owl = (
     alt="Unimpressed Owl" />
 );
 ```
+
+# Event Listeners
+```js
+<img onClick={myFunc} />
+```
