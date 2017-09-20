@@ -77,3 +77,29 @@ ReactDOM.render(
   document.getElementById('app')
 );
 ```
+
+## Accessing variables from outside a JSX expression
+const name = 'Gerdo';
+const greeting = <p>Hello, {name}!</p>;
+
+### Accessing objects
+It is very common to store attributes in objects:
+```js
+const pics = {
+  panda: "http://bit.ly/1Tqltv5",
+  owl: "http://bit.ly/1XGtkM3",
+  owlCat: "http://bit.ly/1Upbczi"
+}; 
+
+const panda = (
+  <img 
+    src={pics.panda} 
+    alt="Lazy Panda" />
+);
+
+const owl = (
+  <img 
+    src={pics.owl} 
+    alt="Unimpressed Owl" />
+);
+```
