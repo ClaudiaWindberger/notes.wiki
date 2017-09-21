@@ -184,5 +184,5 @@ import ReactDOM from 'react-dom';
 
 ## Create a component class
 ```js
-class YourComponentNameGoesHere extends React.Component {}
+class MyComponentClass extends React.Component {}
 ```
