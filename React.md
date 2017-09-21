@@ -186,3 +186,4 @@ import ReactDOM from 'react-dom';
 ```js
 class MyComponentClass extends React.Component {}
 ```
+!!!Component class variable names must begin with capital letters!!!
