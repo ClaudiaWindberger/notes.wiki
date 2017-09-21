@@ -181,3 +181,8 @@ Get the React library (needed to use JSX):
 import React from 'react';
 import ReactDOM from 'react-dom';
 ```
+
+## Create a component class
+```js
+class YourComponentNameGoesHere extends React.Component {}
+```
