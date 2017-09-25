@@ -193,7 +193,7 @@ class MyComponentClass extends React.Component {
 !!!Component class variable names must begin with capital letters!!!
 
 ## Create a component instance
-```
+```js
 ReactDOM.render(
 	<MyComponentClass />, 
 	document.getElementById('app')
