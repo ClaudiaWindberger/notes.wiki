@@ -184,6 +184,18 @@ import ReactDOM from 'react-dom';
 
 ## Create a component class
 ```js
-class MyComponentClass extends React.Component {}
+class MyComponentClass extends React.Component {
+  render() {
+    return <h1>Hello world</h1>;
+  }
+}
 ```
 !!!Component class variable names must begin with capital letters!!!
+
+## Create a component instance
+```
+ReactDOM.render(
+	<MyComponentClass />, 
+	document.getElementById('app')
+);
+```
