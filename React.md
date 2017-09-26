@@ -202,3 +202,30 @@ ReactDOM.render(
 	document.getElementById('app')
 );
 ```
+
+## Use .this in combination with get
+```js
+class IceCreamGuy extends React.Component {
+  get food() {
+    return 'ice cream';
+  }
+  render() {
+    return <h1>I like {this.food}.</h1>;
+  }
+}
+```
+
+## Use event listeners in components
+```js
+class MyClass extends React.Component {
+  myFunc() {
+    alert('Stop it.  Stop hovering.');
+  }
+  render() {
+    return (
+      <div onHover={this.myFunc}>
+      </div>
+    );
+  }
+}
+```
