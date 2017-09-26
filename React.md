@@ -244,3 +244,9 @@ class Crazy extends React.Component {
   }
 }
 ```
+
+## Use a variable from a different file
+If your filepath doesn't have a file extension, then ".js" is assumed. So the above example could be shortened so .js wouldn't be necessary.
+```js
+import { NavBar } from './NavBar.js';
+```
