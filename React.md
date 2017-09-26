@@ -203,7 +203,7 @@ ReactDOM.render(
 );
 ```
 
-## Use .this in combination with get
+## Use this in combination with get
 ```js
 class IceCreamGuy extends React.Component {
   get food() {
