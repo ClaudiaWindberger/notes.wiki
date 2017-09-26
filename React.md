@@ -185,9 +185,10 @@ import ReactDOM from 'react-dom';
 ## Create a component class
 It must have a render and a return
 ```js
-class MyComponentClass extends React.Component {
+class Random extends React.Component {
   render() {
-    return <h1>Hello world</h1>;
+    const n = Math.floor(Math.random()*10+1);
+    return <h1>The number is {n}!</h1>;
   }
 }
 ```
@@ -197,7 +198,7 @@ class MyComponentClass extends React.Component {
 This will call the render method of the component class above.
 ```js
 ReactDOM.render(
-	<MyComponentClass />, 
+	<Random />, 
 	document.getElementById('app')
 );
 ```
