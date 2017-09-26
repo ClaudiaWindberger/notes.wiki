@@ -229,3 +229,18 @@ class MyClass extends React.Component {
   }
 }
 ```
+
+## Render a component within another component
+```js
+class OMG extends React.Component {
+  render() {
+    return <h1>Whooaa!</h1>;
+  }
+}
+
+class Crazy extends React.Component {
+  render() {
+    return <OMG />;
+  }
+}
+```
