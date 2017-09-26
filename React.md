@@ -183,6 +183,7 @@ import ReactDOM from 'react-dom';
 ```
 
 ## Create a component class
+It must have a render and a return
 ```js
 class MyComponentClass extends React.Component {
   render() {
