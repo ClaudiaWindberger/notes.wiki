@@ -247,6 +247,18 @@ class Crazy extends React.Component {
 
 ## Use a variable from a different file
 If your filepath doesn't have a file extension, then ".js" is assumed. So the above example could be shortened so .js wouldn't be necessary.
+
+Export in one file (just add the word export before the existing class/const etc)
 ```js
-import { NavBar } from './NavBar.js';
+export const faveManifestos = {
+  futurist: 'http://bit.ly/1lKuB2I',
+  SCUM:     'http://bit.ly/1xWjvYc',
+  cyborg:   'http://bit.ly/16sbeoI'
+};
+
+export const alsoRan = 'TimeCube';
+```
+And import in the other
+```js
+import { faveManifestos, alsoRan } from './Manifestos';
 ```
