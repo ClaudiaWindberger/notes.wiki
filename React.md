@@ -262,3 +262,6 @@ And import in the other
 ```js
 import { faveManifestos, alsoRan } from './Manifestos';
 ```
+
+## Pass information to another component (props)
+A component's props is an object. It holds information about that component.
