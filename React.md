@@ -264,4 +264,13 @@ import { faveManifestos, alsoRan } from './Manifestos';
 ```
 
 ## Pass information to another component (props)
-A component's props is an object. It holds information about that component.
+A component's props is an object. It holds information about that component. Everything that isn't a string needs to go in {}
+```js
+<Greeting name="Frarthur" town="Flundon" age={2} haunted={false} />
+```
+```js
+ReactDOM.render(
+	<PropsDisplayer myProp="Hello" />, 
+	document.getElementById('app')
+);
+```
