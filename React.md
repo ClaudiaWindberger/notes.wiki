@@ -293,3 +293,9 @@ export class Greeting extends React.Component {
   }
 }
 ```
+And import in the other file:
+```js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { Greeting } from './Greeting.js';
+```
