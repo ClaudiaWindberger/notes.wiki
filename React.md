@@ -263,7 +263,7 @@ And import in the other
 import { faveManifestos, alsoRan } from './Manifestos';
 ```
 
-## Pass information to another component (props)
+## Pass information to a component (props)
 A component's props is an object. It holds information about that component. Everything that isn't a string needs to go in {}
 ```js
 <Greeting name="Frarthur" town="Flundon" age={2} haunted={false} />
@@ -283,3 +283,5 @@ ReactDOM.render(
   document.getElementById('app')
 );
 ```
+
+## Pass information from one component to another
