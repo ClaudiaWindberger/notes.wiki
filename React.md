@@ -285,17 +285,41 @@ ReactDOM.render(
 ```
 
 ## Pass information from one component to another
-Export the component:
+Export the component (greeting.js):
 ```js
+import React from 'react';
+
+
 export class Greeting extends React.Component {
   render() {
     return <h1>Hi there, {this.props.name}!</h1>;
   }
 }
 ```
-And import in the other file:
+And import in the other file (app.js):
 ```js
 import React from 'react';
 import ReactDOM from 'react-dom';
-import { Greeting } from './Greeting.js';
+import { Greeting } from './Greeting';
+
+class App extends React.Component {
+  render() {
+    return (
+      <div>
+        <h1>
+          Hullo and, "Welcome to The Newzz," "On Line!"
+        </h1>
+        <Greeting name="name" />
+        <article>
+          Latest newzz:  where is my phone?
+        </article>
+      </div>
+    );
+  }
+}
+
+ReactDOM.render(
+  <App />, 
+  document.getElementById('app')
+);
 ```
