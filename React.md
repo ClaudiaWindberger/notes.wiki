@@ -268,9 +268,18 @@ A component's props is an object. It holds information about that component. Eve
 ```js
 <Greeting name="Frarthur" town="Flundon" age={2} haunted={false} />
 ```
+
+## Display passed information
+Include this.props.name-of-information in that component class's render method's return statement.
 ```js
+class Greeting extends React.Component {
+  render() {
+    return <h1>Hi there, {this.props.firstName}!</h1>;
+  }
+}
+
 ReactDOM.render(
-	<PropsDisplayer myProp="Hello" />, 
-	document.getElementById('app')
+  <Greeting firstName='Groberta' />, 
+  document.getElementById('app')
 );
 ```
