@@ -285,3 +285,11 @@ ReactDOM.render(
 ```
 
 ## Pass information from one component to another
+Export the component:
+```js
+export class Greeting extends React.Component {
+  render() {
+    return <h1>Hi there, {this.props.name}!</h1>;
+  }
+}
+```
