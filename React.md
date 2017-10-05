@@ -376,3 +376,22 @@ class Example extends React.Component {
 }
 ```
 !!! Note: onClick is just an attribute name, it doesn't do anything 
+
+## this.props.children
+So far, all of the components that you've seen have been self-closing tags, such as <MyComponentClass />. They don't have to be! You could write <MyComponentClass></MyComponentClass>, and this.props.children would return everything in between <MyComponentClass> and </MyComponentClass>.
+
+```js
+class BigButton extends React.Component {
+  render() {
+    console.log(this.props.children);
+    return <button>Yo I am big</button>;
+  }
+}
+
+<BigButton>
+  I am a child of BigButton.
+</BigButton>
+```
+
+If a component has more than one child between its JSX tags, then this.props.children will return those children in an array. However, if a component has only one child, then this.props.children will return the single child, not wrapped in an array.
+
