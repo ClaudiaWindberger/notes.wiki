@@ -375,3 +375,4 @@ class Example extends React.Component {
   }
 }
 ```
+!!! Note: onClick is just an attribute name, it doesn't do anything 
