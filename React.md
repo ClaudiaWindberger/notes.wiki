@@ -263,13 +263,13 @@ And import in the other
 import { faveManifestos, alsoRan } from './Manifestos';
 ```
 
-## Pass information to a component (props)
+## Props - Pass information to a component
 A component's props is an object. It holds information about that component. Everything that isn't a string needs to go in {}
 ```js
 <Greeting name="Frarthur" town="Flundon" age={2} haunted={false} />
 ```
 
-## Display passed information
+### Display passed information
 Include this.props.name-of-information in that component class's render method's return statement.
 ```js
 class Greeting extends React.Component {
@@ -284,7 +284,7 @@ ReactDOM.render(
 );
 ```
 
-## Pass information from one component to another
+### Pass information from one component to another
 Export the component (greeting.js):
 ```js
 import React from 'react';
@@ -322,4 +322,36 @@ ReactDOM.render(
   <App />, 
   document.getElementById('app')
 );
+```
+
+### Use this information for decisions
+```js
+export class Greeting extends React.Component {
+  render() {
+  	if (this.props.signedIn == false) {
+  	  return <h1>GO AWAY</h1>;
+  	} else {
+  	  return <h1>Hi there, {this.props.name}!</h1>;
+  	}
+  }
+}
+```
+```js
+import { Greeting } from './Greeting';
+
+class App extends React.Component {
+  render() {
+    return (
+      <div>
+        <h1>
+          Hullo and, "Welcome to The Newzz," "On Line!"
+        </h1>
+        <Greeting name="Alison" signedIn={false} />
+        <article>
+          Latest:  where is my phone?
+        </article>
+      </div>
+    );
+  }
+}
 ```
