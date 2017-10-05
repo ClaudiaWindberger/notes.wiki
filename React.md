@@ -355,3 +355,23 @@ class App extends React.Component {
   }
 }
 ```
+
+## Use event handlers in component classes
+Define it first in a class, then you can render it:
+```js
+class Example extends React.Component {
+  handleEvent() {
+    alert(`I am an event handler.
+      If you see this message,
+      then I have been called.`);
+  }
+
+  render() {
+    return (
+      <h1 onClick={this.handleEvent}>
+        Hello world
+      </h1>
+    );
+  }
+}
+```
