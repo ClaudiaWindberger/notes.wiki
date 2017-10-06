@@ -396,3 +396,13 @@ class BigButton extends React.Component {
 If a component has more than one child between its JSX tags, then this.props.children will return those children in an array. However, if a component has only one child, then this.props.children will return the single child, not wrapped in an array.
 
 ## defaultProps
+Display a default message if no information gets passed
+```js
+class Example extends React.Component {
+  render() {
+    return <h1>{this.props.text}</h1>;
+  }
+}
+
+Example.defaultProps = { text: 'yo' };
+```
