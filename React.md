@@ -409,3 +409,22 @@ Example.defaultProps = { text: 'yo' };
 
 ## State
 Unlike props, a component's state is not passed in from the outside. A component decides its own state.
+```js
+constructor(props) {
+    super(props);
+    this.state = { mood: 'decent' };
+  }
+```
+Constructor and super are both features of ES6, not unique to React. Components always have to call super in their constructors to be set up properly.
+
+### Access a state
+Just like this.props, you can use this.state from any property defined inside of a component class's body.
+```js
+render() {
+    return (
+      <h1>
+        I'm feeling {this.state.mood}!
+      </h1>
+    );
+  }
+```
