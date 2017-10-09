@@ -428,3 +428,25 @@ render() {
     );
   }
 ```
+
+### Update a state
+```js
+constructor(props) {
+  	super(props);
+    this.state = {
+      mood:   'great',
+      hungry: false
+    };
+  }
+```
+Now, let's say that <Example /> were to call:
+```js
+this.setState({ hungry: true });
+``
+After that call, here is what <Example />'s state would be:
+```js
+{
+  mood:   'great',
+  hungry: true
+}
+```
