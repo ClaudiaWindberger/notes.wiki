@@ -442,7 +442,7 @@ constructor(props) {
 Now, let's say that <Example /> were to call:
 ```js
 this.setState({ hungry: true });
-``
+```
 After that call, here is what <Example />'s state would be:
 ```js
 {
