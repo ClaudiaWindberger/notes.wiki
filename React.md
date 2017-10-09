@@ -450,3 +450,21 @@ After that call, here is what <Example />'s state would be:
   hungry: true
 }
 ```
+
+The most common way is to setState from another function
+```js
+class Example extends React.Component {
+  constructor(props) {
+    super(props);
+    this.state = { weather: 'sunny' };
+    this.makeSomeFog = this.makeSomeFog.bind(this);
+  }
+
+  makeSomeFog() {
+    this.setState({
+      weather: 'foggy'
+    });
+  }
+}
+```
+Due to the way that event handlers are bound in JavaScript, whenever you define an event handler that uses this, you need to add this.methodName = this.methodName.bind(this) to your constructor function.
