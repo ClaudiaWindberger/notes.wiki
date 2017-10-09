@@ -420,11 +420,10 @@ Constructor and super are both features of ES6, not unique to React. Components 
 ### Access a state
 Just like this.props, you can use this.state from any property defined inside of a component class's body.
 ```js
-
 render() {
     return (
       <h1>
-        I'm feeling {this.state.mood}!
+        I am feeling {this.state.mood}!
       </h1>
     );
   }
