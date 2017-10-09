@@ -406,3 +406,6 @@ class Example extends React.Component {
 
 Example.defaultProps = { text: 'yo' };
 ```
+
+## State
+Unlike props, a component's state is not passed in from the outside. A component decides its own state.
