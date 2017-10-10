@@ -473,3 +473,5 @@ Due to the way that event handlers are bound in JavaScript, whenever you define 
 Any time that you call this.setState(), this.setState() AUTOMATICALLY calls .render() as soon as the state has changed.
 
 That is why you can't call this.setState() from inside of the .render() method! this.setState() automatically calls .render(). If .render() calls this.setState(), then an infinite loop is created.
+
+## Pass props from a stateful component to a stateless component
