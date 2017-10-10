@@ -508,3 +508,11 @@ ReactDOM.render(
   document.getElementById('app')
 );
 ```
+
+## Props vs state
+A React component should use props to store information that can be changed, but can only be changed by a different component.
+
+A React component should use state to store information that the component itself can change.
+
+## Child Components Update Their Parents' state
+
