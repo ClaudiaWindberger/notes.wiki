@@ -474,4 +474,37 @@ Any time that you call this.setState(), this.setState() AUTOMATICALLY calls .ren
 
 That is why you can't call this.setState() from inside of the .render() method! this.setState() automatically calls .render(). If .render() calls this.setState(), then an infinite loop is created.
 
+# Examples
 ## Pass props from a stateful component to a stateless component
+child.js:
+```js
+import React from 'react';
+
+export class Child extends React.Component{
+    render() {
+    return <h1>Hey, my name is {this.props.name}!</h1>;
+  }
+}
+```
+
+parent.js:
+```js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { Child } from './Child'
+
+class Parent extends React.Component{
+  	constructor(props){
+      super(props);
+      this.state = { name: 'Frarthur' };
+    }
+    render() {
+    return <Child name={this.state.name} />;
+  }
+}
+
+ReactDOM.render(
+	<Parent />,
+  document.getElementById('app')
+);
+```
