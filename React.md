@@ -587,3 +587,5 @@ ReactDOM.render(
 	document.getElementById('app')
 );
 ```
+
+## Child components update sibling components
