@@ -476,6 +476,7 @@ That is why you can't call this.setState() from inside of the .render() method! 
 
 # Examples
 ## Pass props from a stateful component to a stateless component
+A stateful parent component passes down a prop to a stateless, child component
 child.js:
 ```js
 import React from 'react';
@@ -515,6 +516,7 @@ A React component should use props to store information that can be changed, but
 A React component should use state to store information that the component itself can change.
 
 ## Child Components Update Their Parents' state
+A stateful parent component passes down an event handler to a stateless, child component. The child component then uses that event handler to update its parent's state.
 child.js
 ```js
 import React from 'react';
@@ -589,3 +591,11 @@ ReactDOM.render(
 ```
 
 ## Child components update sibling components
+A child component updates its parent's state, and the parent passes that state to a sibling component.
+!!!NOTE Components should only have 1 job so the above example is not great. That's why we have this example.
+You will have one stateless component display information, and a different stateless component offer the ability to change that information.
+
+Split up the jobs between child and sibling, add the variable to sibling and display it:
+
+```js
+```
