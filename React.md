@@ -696,3 +696,22 @@ export class Sibling extends React.Component {
 The outer curly braces say, "everything between us should be read as JavaScript, not JSX."
 The inner curly braces create a JavaScript object literal. They make this a valid JavaScript object.
 
+## Style Object Variables
+```js
+import React from 'react';
+
+const styles = {
+  color: 'darkcyan',
+  background: 'mintcream'
+};
+
+export class StyledClass extends React.Component {
+  render() {
+    return (
+      <h1 style={styles}>
+        Hello world
+      </h1>
+    );
+  }
+}
+```
