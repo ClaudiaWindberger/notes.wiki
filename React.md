@@ -715,3 +715,33 @@ export class StyledClass extends React.Component {
   }
 }
 ```
+!!!NOTE In react styles are written in camelCase
+```js
+const styles = {
+  marginTop:       "20px",
+  backgroundColor: "green"
+};
+```
+
+## Style variables
+```js
+const blue = 'rgb(139, 157, 195)';
+const darkBlue = 'rgb(059, 089, 152)';
+const lightBlue = 'rgb(223, 227, 238)';
+const grey = 'rgb(247, 247, 247)';
+const white = 'rgb(255, 255, 255)';
+
+export const colorStyles = {
+  blue: blue,
+  darkBlue: darkBlue,
+  lightBlue: lightBlue,
+  grey: grey,
+  white: white
+};
+```
+And use them in different files:
+```js
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { colorStyles } from './facebookStyles';
+```
