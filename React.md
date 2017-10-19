@@ -745,3 +745,10 @@ import React from 'react';
 import ReactDOM from 'react-dom';
 import { colorStyles } from './facebookStyles';
 ```
+
+## Separate Container Components From Presentational Component
+If a component has to have state, make calculations based on props, or manage any other complex logic, then that component shouldn't also have to render HTML-like JSX.
+
+Instead of rendering HTML-like JSX, the component should render another component. It should be that component's job to render HTML-like JSX.
+
+A presentational component will always get rendered by a container component.
