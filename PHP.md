@@ -212,6 +212,9 @@ foreach ($salad as $ingredient=>$include) {
 For example in if statement, when certain item is found, add:
 break;
 
+## Skip an item in a loop
+Similar to break, add continue;
+
 ## While loops
 You don't know how many times you want to repeat the loop - will operate as long as condition is true
 ```php
