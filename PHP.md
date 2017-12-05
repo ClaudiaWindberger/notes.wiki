@@ -199,6 +199,7 @@ Goes through every element of a list
 For each thing in $numbers, assign that thing temporarily to the variable $item.
 
 ## For each loops with associative arrays
+Access the key
 ```php
 $salad = array('lettuce' => 'with', 'tomato' => 'without', 'onions' => 'with');
 
