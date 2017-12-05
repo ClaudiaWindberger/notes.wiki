@@ -208,6 +208,10 @@ foreach ($salad as $ingredient=>$include) {
       }
 ```
 
+## Break out of loop
+For example in if statement, when certain item is found, add:
+break;
+
 ## While loops
 You don't know how many times you want to repeat the loop - will operate as long as condition is true
 ```php
