@@ -501,3 +501,5 @@ Bring variable inside a function
 ```
 function () use($useme) {}
 ```
+
+## isset()
