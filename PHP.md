@@ -31,6 +31,9 @@ Or with inline frame
 <iframe src="external.php"></iframe>
 ```
 
+Difference include and require
+If a file can't be found in a require the rest of the code won't be executed
+
 ## Output
 ```PHP
     <?php
