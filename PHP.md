@@ -483,5 +483,18 @@ Blogger::say();
 echo Blogger::cats;
 ```
 
+# Pre defined php functions
 
+## func_get_args()
+Turns the arguments passed into a function into an array
 
+## is_numeric()
+Check if it's a number
+
+## array_sum()
+
+## use ()
+Bring variable inside a function
+```
+function () use($useme) {}
+```
