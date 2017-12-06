@@ -212,6 +212,10 @@ foreach ($salad as $ingredient=>$include) {
 For example in if statement, when certain item is found, add:
 break;
 
+Break out of nested loops:
+break 2;
+Breaks out of the current loop and the parent loop.
+
 ## Skip an item in a loop
 Similar to break, add continue;
 
