@@ -128,6 +128,12 @@ var copyOfMyArray = myArray.slice(0);
 ```
 
 # Strings
+## Turn string into number
+```js
+parseInt('10');
+parseFloat('2.50');
+```
+
 ## Quotes in a string:
 ```js
 var sampleStr = "Alan said, \"Peter is learning JavaScript\".";
